@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flex grow</title>
+    <style>
+        /*perbandingan flex grow*/
+        .container{
+            display: flex;
+            flex-direction: row;
+        }
+        .conten{
+            background-color: aqua;
+            border: 2px solid blue;
+            padding: 5px;
+            margin: 5px;
+        }
+        .small {flex-grow: 1;}
+        .large{flex-grow: 2;}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="conten small">A</div>
+        <div class="conten large">B</div>
+        <div class="conten small">C</div>
+        <div class="conten large">D</div>
+        <div class="conten small">E</div>
+    </div>
+</body>
+</html>

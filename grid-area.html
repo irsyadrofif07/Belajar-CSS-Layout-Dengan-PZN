@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>grid-area</title>
+    <style>
+      .container {
+        display: grid;
+        grid-template-columns: 100px auto 100px;
+        grid-template-rows: 50px auto 100px;
+        grid-template-areas: 
+        "header header header"
+        ". conten. "
+        "footer footer footer";
+      }
+      .header {
+        background-color: aqua;
+        grid-area: header;
+      }
+      .footer {
+        background-color: aqua;
+        grid-area: footer;
+      }
+      .conten {
+        background-color: bisque;
+        grid-area: conten;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">Selamat Datang di Web Programer Zaman Now</div>
+      <div class="conten">
+        <h1>Programer Zaman Now</h1>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Illum, enim
+          architecto. Voluptatum vitae magni laborum enim dicta velit illo porro
+          molestias, consequuntur earum excepturi sed deserunt nemo veritatis, a
+          saepe!
+        </p>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro sed
+          explicabo ipsum pariatur omnis praesentium laudantium consequuntur
+          unde similique quas aperiam eos delectus hic error, ipsa alias nostrum
+          et velit!
+        </p>
+      </div>
+      <div class="footer">Develop with love by programer zaman now</div>
+    </div>
+  </body>
+</html>
